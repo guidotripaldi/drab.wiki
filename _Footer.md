@@ -1,1 +1,1 @@
-My Custo footer
+My Custom footer
